@@ -2,7 +2,6 @@
 
 *{
     background-color: #18191B;
-    height: 100 vh;
     color: white;
 }
 
@@ -10,7 +9,24 @@
     color: #C3C4C5;
 }
 
+.recent-contributions{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+
+}
+
+a:hover{
+    text-decoration: 1px solid white underline;
+}
+
 .bi-box-arrow-up-right{
     font-size: 10px;
 }
+
+
+
+
 
