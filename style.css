@@ -1,0 +1,16 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+
+*{
+    background-color: #18191B;
+    height: 100 vh;
+    color: white;
+}
+
+.time{
+    color: #C3C4C5;
+}
+
+.bi-box-arrow-up-right{
+    font-size: 10px;
+}
+
